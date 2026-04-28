@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+*.egg-info/
+.env
+
+# Node
+node_modules/
+dist/
+.vite/
+
+# Docker
+.dockerignore
+
+# IDE
+.idea/
+.vscode/
+
+# DB
+*.sqlite3
+pg_data/
+
+# Test data
+test.json
